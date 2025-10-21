@@ -1,0 +1,576 @@
+2025-10-21 09:31:16,984 ERROR safe_get_klines error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:16,986 ERROR safe_get_klines error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,136 ERROR fetch_and_process error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,137 ERROR fetch_and_process error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,141 ERROR safe_get_klines error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,144 ERROR safe_get_klines error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,145 ERROR fetch_and_process error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:17,146 ERROR fetch_and_process error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,912 ERROR safe_get_klines error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,917 ERROR safe_get_klines error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,921 ERROR fetch_and_process error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,939 ERROR fetch_and_process error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,954 ERROR safe_get_klines error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,967 ERROR safe_get_klines error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,971 ERROR fetch_and_process error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:31:40,976 ERROR fetch_and_process error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:02,939 ERROR safe_get_klines error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:02,949 ERROR safe_get_klines error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:02,954 ERROR fetch_and_process error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:02,970 ERROR fetch_and_process error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:02,987 ERROR safe_get_klines error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:03,000 ERROR safe_get_klines error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:03,004 ERROR fetch_and_process error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:03,009 ERROR fetch_and_process error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,847 ERROR safe_get_klines error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,856 ERROR safe_get_klines error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,868 ERROR fetch_and_process error EURUSD 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,882 ERROR fetch_and_process error EURUSD 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,896 ERROR safe_get_klines error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,909 ERROR safe_get_klines error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,914 ERROR fetch_and_process error GBPJPY 3m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.
+2025-10-21 09:32:24,920 ERROR fetch_and_process error GBPJPY 5m: Already tz-aware, use tz_convert to convert.
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 448, in fetch_and_process
+    df = safe_get_klines(symbol, timeframe, limit=LIMIT)
+  File "C:\Users\MANTENCION\bot\ia.py", line 170, in safe_get_klines
+    df['timestamp'] = pd.to_datetime(df['timestamp']).dt.tz_localize('UTC')
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\accessor.py", line 112, in f
+    return self._delegate_method(name, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\accessors.py", line 132, in _delegate_method
+    result = method(*args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\indexes\datetimes.py", line 293, in tz_localize
+    arr = self._data.tz_localize(tz, ambiguous, nonexistent)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\_mixins.py", line 81, in method
+    return meth(self, *args, **kwargs)
+  File "C:\Users\MANTENCION\AppData\Roaming\Python\Python313\site-packages\pandas\core\arrays\datetimes.py", line 1085, in tz_localize
+    raise TypeError("Already tz-aware, use tz_convert to convert.")
+TypeError: Already tz-aware, use tz_convert to convert.

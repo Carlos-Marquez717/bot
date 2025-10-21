@@ -1,0 +1,900 @@
+2025-10-21 09:12:56,078 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:56,086 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:56,109 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:56,131 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,042 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,715 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,722 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,724 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,725 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:12:57,726 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:18,363 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:18,370 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:18,394 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:18,417 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,388 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,474 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,500 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,503 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,526 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:19,561 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:39,896 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:39,900 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:39,926 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:39,949 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,719 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,837 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,838 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,848 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,849 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:13:40,851 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:00,977 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:00,982 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,006 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,030 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,657 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,818 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,957 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:01,997 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:02,004 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:02,006 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,193 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,197 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,228 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,274 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,829 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,857 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:22,978 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:23,011 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:23,012 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:23,012 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:43,125 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:43,134 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:43,158 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:43,181 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,382 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,490 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,495 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,502 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,504 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:14:44,514 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:04,648 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:04,653 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:04,697 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:04,703 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,395 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,466 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,507 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,508 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,514 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:05,723 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:25,797 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:25,849 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:25,903 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:25,988 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:26,768 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:26,885 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:26,926 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:26,929 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:27,268 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:27,564 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:47,672 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:47,978 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:47,983 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:48,005 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:48,866 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:48,882 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:48,889 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:49,171 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:49,285 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:49,591 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 388, in fetch_and_process
+    conf_label, conf_pct = classify_score(score)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:57,511 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:57,516 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:57,542 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:57,572 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,218 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,390 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,435 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,483 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,489 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:15:58,497 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,187 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,189 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,229 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,251 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,973 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:19,974 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:20,001 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:20,036 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:20,037 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:20,042 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:40,329 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:40,329 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:40,362 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:40,398 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,622 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,628 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,636 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,645 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,650 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:16:41,651 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:01,758 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:01,761 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:01,788 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:01,813 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,581 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,665 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,683 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,689 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,694 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:02,713 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:22,803 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:22,809 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:22,834 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:22,859 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,523 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,561 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,606 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,609 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,652 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:23,777 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:43,928 ERROR fetch_and_process error EURUSD 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:43,929 ERROR fetch_and_process error EURUSD 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:43,962 ERROR fetch_and_process error GBPJPY 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:43,984 ERROR fetch_and_process error GBPJPY 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:44,574 ERROR fetch_and_process error BTCUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:44,575 ERROR fetch_and_process error BTCUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:44,889 ERROR fetch_and_process error SOLUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:44,894 ERROR fetch_and_process error SOLUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:44,900 ERROR fetch_and_process error ETHUSDT 3m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
+2025-10-21 09:17:45,045 ERROR fetch_and_process error ETHUSDT 5m: name 'detectar_patrones' is not defined
+Traceback (most recent call last):
+  File "C:\Users\MANTENCION\bot\ia.py", line 390, in fetch_and_process
+    patterns = detectar_patrones(df)
+               ^^^^^^^^^^^^^^^^^
+NameError: name 'detectar_patrones' is not defined
